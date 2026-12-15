@@ -124,13 +124,13 @@ $query = mysqli_query($koneksi, $sql);
 
 ![Data Mahasiswa Sesudah Perbaikan](SS/sesudah.png)
 
-![Struktur Database akademik1 di phpMyAdmin](SS/sesudah1.jpg)
+![Struktur Database akademik1 di phpMyAdmin](SS/sesudah1.png)
 
 ---
 
 ## 🛠️ 4. Penanganan Kendala (Error & Fix)
 
-![Kondisi Kolom tanggal_lahir NULL](SS/error.jpg)
+![Kondisi Kolom tanggal_lahir NULL](SS/error.png)
 
 | Kategori | Detail Permasalahan | Solusi & Langkah Perbaikan |
 | :--- | :--- | :--- |
